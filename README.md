@@ -26,4 +26,4 @@ pod "Screeb", "3.1.1"
 ## Documentation
 
 - [Installation & setup](https://developers.screeb.app/sdk-ios/install)
-- [Changelog](https://www.notion.so/screeb/iOS-SDK-4ad6756875a14f2eb60711b86150a29d)
+- [Changelog](https://developers.screeb.app/sdk-ios/changelog)
