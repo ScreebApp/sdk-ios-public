@@ -25,8 +25,8 @@ let package = Package(
                path: "Sources/BinaryFramework"),
         .binaryTarget(
             name: "Screeb",
-            url: "https://github.com/ScreebApp/sdk-ios-public/releases/download/5.0.0/Screeb.zip",
-            checksum: "8f409bb20f269ed365156c8b1ea4e1c3836f2c5f8d34a8962eaee92007c097c7"
+            url: "https://github.com/ScreebApp/sdk-ios-public/releases/download/5.1.0/Screeb.zip",
+            checksum: "74b26149a931b776db9f0b7fa0815499157e61bb88dd3d224ce21f6a8cc1d37b"
         )
     ]
 )
